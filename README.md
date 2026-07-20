@@ -1,16 +1,14 @@
-# Day 1: HTML skeleton
+# Day 2: CSS styling basics
 
 **required tasks:**  
 
-1. Set up your dev environment: Install VS Code. Add extensions: Live Server, Prettier, Auto Rename Tag. Create a project folder named `day1-html`.
-2. Read — HTML document structure: Read MDN: "Getting started with HTML" ( [HTML: HyperText Markup Language | MDN ](https://developer.mozilla.org/en-US/docs/Web/HTML) ). Focus on: doctype, html/head/body, basic tags (h1-h6, p, a, img, ul/li).
-3. Build the page skeleton: Create index.html. Add `<!DOCTYPE html>`, `<head>` with `<title>` and `<meta charset>`, and an empty `<body>`.
-4. Add semantic sections: Inside `<body>`, add: `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`. No styling yet — just structure.
-5. Build the Header + Nav: Inside `<main>`, add a hero section with: one `<h1>`, one `<p>` (short tagline), and one `<img>` (use any placeholder image).
-6. Build the Hero Section: Inside `<main>`, add a hero section with: one `<h1>`, one `<p>` (short tagline), and one `<img>` (use any placeholder image).
-7. Build the Footer: Add copyright text and 2-3 social/contact links inside `<footer>`.
-8. Validate your HTML: Run your page through https://validator.w3.org/ and fix any errors shown.
-9. Push to GitHub: Initialize git (`git init`), create a repo on GitHub, then `git add .`, `git commit -m "Day 1: HTML skeleton"`, `git push`.
+1. Read — CSS fundamentals: Read MDN: "CSS basics" ( [CSS styling basics - Learn web development | MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps) ). Focus on: selectors, box model, colors, units (px, %, rem)..
+2. Create your stylesheet: Create `style.css` and link it to `index.html` using `<link rel="stylesheet">`.
+3. Style the Header + Nav: Add background color, padding, and horizontal spacing for nav links using basic CSS (no Flexbox yet).
+4. Style the Hero Section: Add font sizes, text alignment, and spacing (margin/padding) for the `<h1>` and `<p>`.
+5. Style the Footer: Add background color, text color, and padding.
+6. Push the  progress: `git add .`, `git commit -m "Day 2: CSS styling"`, `git push`.
+7. send a video to your work.
 
 ---
 
