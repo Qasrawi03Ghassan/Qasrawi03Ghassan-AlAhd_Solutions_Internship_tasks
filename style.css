@@ -83,8 +83,9 @@ section > img{
 }
 
 .cardscon{
-    display: flex;
-    flex-flow: row nowrap;    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
 }
 
 .card{
@@ -101,7 +102,7 @@ section > img{
     p{
         width: 60%;
         justify-self: center;
-        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        line-height: 1.33em;
     }
 }
 footer{
