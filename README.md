@@ -1,11 +1,11 @@
-# Day 4: CSS Grid
+# Day 5: Dev Environment & Terminal Basics
 
-**required tasks:**  
+**required tasks:**
 
-1. Play Flexbox Froggy: Complete Grid Garden  — same idea as Flexbox Froggy but for Grid. ([Grid Garden](https://cssgridgarden.com/)).
-2. Read — CSS Grid basics: Read MDN: "Basic concepts of grid layout" (). ([Basic concepts of grid layout - CSS | MDN ](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Basic_concepts_of_grid_layout)).
-3. Rebuild the feature cards using Grid: Replace the Flexbox feature-card row with `display: grid` and `grid-template-columns`.
-4. Push the progress: `git commit -m "Day 4: CSS Grid"`, `git push`.
+1. Install & configure VS Code extensions: Install Live Server, Prettier, Auto Rename Tag (if not done Day 1). Set Prettier as default formatter.
+2. Learn basic terminal commands: Practice: pwd, ls, cd, mkdir, touch, rm. Use a cheat sheet: ([Command Line Cheat Sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/)).
+3. Run project with Live Server: Open `index.html` with Live Server and confirm live-reload works when editing CSS.
+4. Clean up project structure: Organize files into folders: `/css`, `/images`, `index.html` at root. Update file paths accordingly.
 
 ---
 
