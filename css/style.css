@@ -119,6 +119,11 @@ footer > p {
   color: white;
 }
 
+footer > p > span {
+  font-weight: bold;
+  color: #231f20;
+}
+
 footer > a {
   display: inline-block;
   text-decoration: none;
