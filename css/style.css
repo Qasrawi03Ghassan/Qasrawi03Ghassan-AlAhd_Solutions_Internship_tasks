@@ -88,23 +88,24 @@ section > img {
   grid-template-rows: 1fr;
 }
 
-.card {
-  h2 {
-    font-size: 28px;
-    font-style: italic;
-    font-weight: bold;
-    margin-bottom: 15px;
-  }
-  img {
-    border-radius: 20px;
-    width: 250px;
-  }
-  p {
-    width: 60%;
-    justify-self: center;
-    line-height: 1.33em;
-  }
+.card > h2 {
+  font-size: 28px;
+  font-style: italic;
+  font-weight: bold;
+  margin-bottom: 15px;
 }
+
+.card > img {
+  border-radius: 20px;
+  width: 250px;
+}
+
+.card > p {
+  width: 60%;
+  justify-self: center;
+  line-height: 1.33em;
+}
+
 footer {
   background-color: #3a7dca;
   padding: 15px;
