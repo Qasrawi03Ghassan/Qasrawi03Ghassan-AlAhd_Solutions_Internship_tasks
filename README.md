@@ -1,11 +1,11 @@
-# Day 5: Dev Environment & Terminal Basics
+# Day 6: Git Fundamentals
 
 **required tasks:**
 
-1. Install & configure VS Code extensions: Install Live Server, Prettier, Auto Rename Tag (if not done Day 1). Set Prettier as default formatter.
-2. Learn basic terminal commands: Practice: pwd, ls, cd, mkdir, touch, rm. Use a cheat sheet: ([Command Line Cheat Sheet](https://www.git-tower.com/blog/command-line-cheat-sheet/)).
-3. Run project with Live Server: Open `index.html` with Live Server and confirm live-reload works when editing CSS.
-4. Clean up project structure: Organize files into folders: `/css`, `/images`, `index.html` at root. Update file paths accordingly.
+1. Read the Git Handbook: Read ([About Git - GitHub Docs](https://guides.github.com/introduction/git-handbook/)). Focus on: repo, commit, branch, remote, push/pull.
+2. Watch — Git & GitHub for Beginners: Watch ([Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk)) (freeCodeCamp).
+3. Practice Learn Git Branching: Complete the first 2 levels at ([Learn Git Branching](https://learngitbranching.js.org/)) (interactive, visual).
+4. Create a new branch: Run `git checkout -b feature/footer-update`, make a small change to the footer, commit it. (Done in a separate branch called `feature/footer-update`)
 
 ---
 
